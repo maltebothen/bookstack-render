@@ -1,0 +1,1 @@
+FROM solidnerd/bookstack:latest
